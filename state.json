@@ -298,14 +298,14 @@
   },
   "https://letaky.metro.sk/lacny-kosik/page/1": {
     "final_url": "https://letaky.metro.sk/lacny-kosik/page/1",
-    "title": "This Publication is offline",
-    "og_title": "",
-    "og_desc": "",
-    "og_url": "",
-    "og_image": "",
-    "content_hash": "bf074bfe22b85966",
-    "fingerprint": "d9baec0f9c6fd41e",
-    "saved_at": "2026-11-15T23:00:16.391942+00:00"
+    "title": "METRO SK - Čerstvý výber - Strana 1",
+    "og_title": "METRO SK - Čerstvý výber - Strana 1",
+    "og_desc": "ČERSTVÝ VÝBER Platí pre registrovaných zákazníkov pri osobnom odbere od 30. 11. do 6. 12. 2026 alebo do vypredania zásob. CHLADENÉ 14,99 17,84* 2,69 Losos",
+    "og_url": "https://letaky.metro.sk/lacny-kosik/page/1",
+    "og_image": "https://view.publitas.com/screenshots?gId=11364&height=1904&pId=3577193&src=https%3A%2F%2Fview-private.publitas.com%2Fdynamic_pages%2F3577193%2F1%2Fat1600%3Finclude_image_content%3Dtrue&ts=1796049598&width=1345&s=43736b3cd888eab24ce9613462a455ca62f112af3a975ed6f16f91cda367e0d6",
+    "content_hash": "e3b0c44298fc1c14",
+    "fingerprint": "44453938cd34e2da",
+    "saved_at": "2026-12-04T09:51:13.066885+00:00"
   },
   "https://www.fotoskoda.cz/vanocni-besidka-leica/": {
     "final_url": "https://www.fotoskoda.cz/vanocni-besidka-leica/",
